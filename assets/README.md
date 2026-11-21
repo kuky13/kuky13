@@ -30,3 +30,9 @@ The illustrations were inspected before use: characters, objects and brands, wit
 Bolha’s code, original artwork and animations are under GNU GPL version 3 or later. Original Bolha artwork is by André Ribeiro Lima. The ball in the new previews adapts the GPL vector drawing from [Pestinha](https://github.com/mille-okws/pestinha), created by [mille-okws](https://github.com/mille-okws) and contributors. Bolha is a community fork of that project. See [asset licenses](https://github.com/kuky13/bolha/tree/main/licenses) and [Bolha credits](https://github.com/kuky13/bolha/blob/main/NOTICE.md). No excluded Pestinha photographs or private reference guides were included.
 
 The avatar, Kuky Solutions brand, Drippy and bee illustrations, and OneDrip presentation were included with the owner’s authorization for this profile. They are separate from Bolha’s license; publication does not grant a general reuse license. Private Drippy reference guides were not copied into this profile, Bolha or its releases.
+
+
+`bolha-059-cursor.png` and `bolha-059-baterias.png` are Qt captures from the
+Bolha 0.5.9 interface with sample devices, charge levels and account name.
+Original Bolha artwork is by André Ribeiro Lima under GPL-3.0-or-later.
+See the [Bolha credits](https://github.com/kuky13/bolha/blob/main/NOTICE.md).

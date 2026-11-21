@@ -44,22 +44,18 @@ I develop **OneDrip**, software for phone and electronics repair shops. It bring
 
 ### Bolha
 
-A community mascot for Windows and Android. Bolha wanders across the screen, plays and learns locally from your interactions.
+An open source desktop pet for Windows and Android. Bolha plays, explores and learns locally from your interactions.
 
-**Preview of version 0.5.4:** gradual anger, gentler pointer chewing on the PC, clearer speech and thought bubbles, and a revolution with a sign and bouncing toys. The settings include individual activity controls and 18 guided tests that preserve your mascot’s saved memory.
+On Windows, tap **Left Alt twice** to call Bolha to your cursor. She holds it in her mouth until you click. The battery panel near the clock shows charge levels for compatible devices, with a device icon and details on hover.
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/bolha-054-still.png">
-  <img src="assets/bolha-054-animation.gif" alt="Bolha 0.5.4: a readable sign beside the small mascot, a revolution with bouncing balls, anger growing while held, and two gentle chewing movements." width="720">
-</picture>
+<a href="assets/bolha-059-cursor.png"><img src="assets/bolha-059-cursor.png" alt="Bolha holding the pointer in her mouth." width="380"></a>
+<a href="assets/bolha-059-baterias.png"><img src="assets/bolha-059-baterias.png" alt="The Bolha battery panel showing device icons, charge and a sample user name on hover." width="380"></a>
 
-[View the still scenes](assets/bolha-054-still.png) · [Open the animation](assets/bolha-054-animation.gif)
+*Qt interface captures with sample data.*
 
-*Directed scenes rendered by the real Qt application on Linux, with the interface in Portuguese. These images show the desktop renderer; they are not Android or Windows device recordings.*
+[Windows installer 0.5.9](https://github.com/kuky13/bolha/releases/download/v0.5.9/Bolha-Setup-0.5.9-x64.exe) · [Android APK 0.5.6](https://github.com/kuky13/bolha/releases/download/v0.5.6/Bolha-0.5.6-Android.apk) · [Release notes](https://github.com/kuky13/bolha/releases/latest) · [Source code](https://github.com/kuky13/bolha)
 
-Bolha is an open source fork of [Pestinha](https://github.com/mille-okws/pestinha), created by [mille-okws](https://github.com/mille-okws) and contributors. Bolha’s code, original artwork and animations are available under **GNU GPL version 3 or later**. [Credits and licenses](https://github.com/kuky13/bolha/blob/main/NOTICE.md). Community contributions are welcome.
-
-[Windows installer 0.5.4](https://github.com/kuky13/bolha/releases/download/v0.5.4/Bolha-Setup-0.5.4-x64.exe) · [Android APK 0.5.4](https://github.com/kuky13/bolha/releases/download/v0.5.4/Bolha-0.5.4-Android.apk) · [Latest stable release](https://github.com/kuky13/bolha/releases/latest) · [Source code](https://github.com/kuky13/bolha)
+Bolha is a community fork of [Pestinha](https://github.com/mille-okws/pestinha), created by **mille-okws** and contributors. Its code, original artwork and animations use **GNU GPL version 3 or later**. [Credits and licenses](https://github.com/kuky13/bolha/blob/main/NOTICE.md)
 
 ## Tools I work with
 
