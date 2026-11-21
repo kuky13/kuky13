@@ -46,14 +46,14 @@ I develop **OneDrip**, software for phone and electronics repair shops. It bring
 
 An open source desktop pet for Windows and Android. Bolha plays, explores and learns locally from your interactions.
 
-On Windows, tap **Left Alt twice** to call Bolha to your cursor. She holds it in her mouth until you click. The battery panel near the clock shows charge levels for compatible devices, with a device icon and details on hover.
+On Windows, tap **Left Alt twice** to call Bolha to your cursor. She holds it in her mouth until you click. Open Bolha’s menu from the battery icon near the clock, where the panel shows a charge bar and percentage for compatible devices. Hover over a device to see its full name.
 
 <a href="assets/bolha-059-cursor.png"><img src="assets/bolha-059-cursor.png" alt="Bolha holding the pointer in her mouth." width="380"></a>
-<a href="assets/bolha-059-baterias.png"><img src="assets/bolha-059-baterias.png" alt="The Bolha battery panel showing device icons, charge and a sample user name on hover." width="380"></a>
+<a href="assets/bolha-0590-bateria-windows.png"><img src="assets/bolha-0590-bateria-windows.png" alt="Bolha’s battery panel on Windows showing a headset at 80% charge." width="380"></a>
 
-*Qt interface captures with sample data.*
+*Cursor demo and a real Windows battery reading with the headset name hidden.*
 
-[Windows installer 0.5.9](https://github.com/kuky13/bolha/releases/download/v0.5.9/Bolha-Setup-0.5.9-x64.exe) · [Android APK 0.5.6](https://github.com/kuky13/bolha/releases/download/v0.5.6/Bolha-0.5.6-Android.apk) · [Release notes](https://github.com/kuky13/bolha/releases/latest) · [Source code](https://github.com/kuky13/bolha)
+[Windows installer 0.5.9.0](https://github.com/kuky13/bolha/releases/download/v0.5.9.0/Bolha-Setup-0.5.9.0-x64.exe) · [Android APK 0.5.9.0](https://github.com/kuky13/bolha/releases/download/v0.5.9.0/Bolha-0.5.9.0-Android.apk) · [Release notes](https://github.com/kuky13/bolha/releases/tag/v0.5.9.0) · [Source code](https://github.com/kuky13/bolha)
 
 Bolha is a community fork of [Pestinha](https://github.com/mille-okws/pestinha), created by **mille-okws** and contributors. Its code, original artwork and animations use **GNU GPL version 3 or later**. [Credits and licenses](https://github.com/kuky13/bolha/blob/main/NOTICE.md)
 
